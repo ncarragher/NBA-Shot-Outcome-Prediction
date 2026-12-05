@@ -1,2 +1,2 @@
 # NBA-Shot-Outcome-Prediction
-NBA shot outcome prediction using statistical modeling and exploratory data analysis in R.
+This project uses NBA shot data to analyze shooting performance and predict shot outcomes using statistical modeling in R.
